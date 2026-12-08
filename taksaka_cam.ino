@@ -10,9 +10,9 @@
 #include "esp_http_server.h"
 
 // ---- Konfigurasi AP Darurat & mDNS ----
-static const char* AP_SSID        = "ESP32CAM-Angga";
-static const char* AP_PASSWORD    = "spiderman";
-static const char* MDNS_HOSTNAME  = "Taksaka_Cam"; // Akses: http://Taksaka_Cam.local
+static const char* AP_SSID        = "SSID";
+static const char* AP_PASSWORD    = "PASWORD";
+static const char* MDNS_HOSTNAME  = "NAMA_HTTP"; // Misal: http://Taksaka_Cam.local
 
 // ---- Pin AI Thinker ESP32-CAM ----
 #define PWDN_GPIO_NUM     32
